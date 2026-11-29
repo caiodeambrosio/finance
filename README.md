@@ -40,4 +40,4 @@ Branches curtas, mensagens no padrão Conventional Commits e toda mudança por P
 
 ## Licença
 
-<!-- Nome da licença (ex.: MIT) ou "Todos os direitos reservados". -->
+Todos os direitos reservados.
