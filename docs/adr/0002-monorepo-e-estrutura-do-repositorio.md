@@ -33,7 +33,6 @@ financas/
 ├── packages/
 │   └── domain/            # tipos, schemas e regras de negócio puras
 ├── docs/
-│   ├── guia-de-desenvolvimento.md
 │   ├── product/           # visão, personas, concorrentes, métricas, roadmap
 │   ├── requirements/      # user stories, regras de negócio, requisitos não funcionais
 │   ├── design/            # links do Figma, fluxos e decisões de UX
@@ -43,13 +42,10 @@ financas/
 │   ├── release/           # política de privacidade, termos, textos das lojas, checklist
 │   ├── operations/        # SLOs, alertas, runbooks/ e postmortems/
 │   ├── retrospectives/    # retrospectivas de cada marco
-│   ├── templates/         # modelos de todos os documentos do guia
 │   └── glossary.md        # glossário do domínio
 ├── infra/                 # docker-compose, IaC
-├── .github/
-│   ├── workflows/         # CI/CD
-│   ├── ISSUE_TEMPLATE/    # modelos de issue (relato de bug)
-│   └── pull_request_template.md
+├── .github/               # só os workflows: os modelos de issue e de PR vêm do repositório .github da conta
+│   └── workflows/         # CI/CD
 ├── .nvmrc
 ├── README.md              # visão geral e como rodar o projeto
 ├── package.json
@@ -93,3 +89,5 @@ financas/
 | --- | --- |
 | 2026-11-21 | Inclusão de `docs/templates/` na estrutura. Complementa a decisão, sem alterá-la. |
 | 2026-11-22 | Detalhamento de `.github/` (modelos de issue e de Pull Request). Complementa a decisão, sem alterá-la. |
+| 2026-11-29 | Remoção de `docs/guia-de-desenvolvimento.md` e `docs/templates/` da estrutura: o projeto passa a seguir o [Engineering Handbook](https://github.com/caiodeambrosio/engineering-handbook) por link, sem copiar o guia nem os modelos. Complementa a decisão, sem alterá-la. |
+| 2026-11-29 | Os modelos de issue e de Pull Request saem de `.github/`: vêm do repositório `.github` da conta, que o GitHub usa em todos os repositórios dela que não tiverem modelos próprios. Complementa a decisão, sem alterá-la. |
